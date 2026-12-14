@@ -27,8 +27,9 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
   return (
     <html lang="id" className={`${epilogue.variable} ${hanken.variable}`}>
       <body>
+        <link rel="preload" as="image" href="/hero/vt-toko.webp" />
         {children}
-        <Script src="/vitariadigitaltopup.js?v=2" strategy="afterInteractive" />
+        <Script src="/vitariadigitaltopup.js?v=3" strategy="afterInteractive" />
       </body>
     </html>
   );
